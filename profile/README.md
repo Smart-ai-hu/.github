@@ -6,7 +6,7 @@ Kis és közepes cégeknek építünk olyan digitális eszközöket, amelyek az 
 üzemelnek, és később sem hagyják magára a tulajdonosukat: minden weboldalunk és
 alkalmazásunk verziókezelt, automatikusan tesztelt, és folyamatos figyelés alatt áll.
 
-📧 hello@smart-ai.hu · 🌐 [smart-ai.hu](https://smart-ai.hu/)
+📧 hello@smart-ai.hu · 🌐 [smart-ai.hu](https://smart-ai.hu/) · [Linktree](https://linktr.ee/smartaihungary)
 
 ---
 
